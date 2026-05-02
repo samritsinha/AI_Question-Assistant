@@ -1,4 +1,4 @@
-const GEMINI_API_KEY = "AIzaSyDORUyRPj64LNnAi7-wQtC8yj4r25qYNXc";
+const GEMINI_API_KEY = "    ";
 
 // Keep service worker alive
 const keepAlive = () => setInterval(chrome.runtime.getPlatformInfo, 20000);
